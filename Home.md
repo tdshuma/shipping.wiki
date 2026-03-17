@@ -9,11 +9,11 @@
     * Controller - Entrypoint for routes.
 
 #### 2. How did you separate:
-* Business logic
+* Business logic:
     * Logic for the application features can be found in the controller, other concerns like storage and networking are handled separately.
-* API integration
+* API integration:
     * Created API classes that has an http client, each endpoint or domain can have its own api class, separate from other logic.
-* Presentation/UI code
+* Presentation/UI code:
     * Running the UI behind templating engine. Also driven by HTML and JS.
 
 #### 3. If this system needed to support multiple courier providers, how would you design it?
